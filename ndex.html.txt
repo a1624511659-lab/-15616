@@ -1,0 +1,19 @@
+[//]: # (HEXO-BLOG-START)
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>联盟博客</title>
+    <style>body{font-family:Arial;max-width:800px;margin:0 auto;padding:20px}</style>
+</head>
+<body>
+    <h1>最新科技产品评测</h1>
+    <article>
+        <h2>2026年智能家居必备TOP5</h2>
+        <p>经过实测推荐的性价比产品...</p>
+        <!-- 实际模板含完整CSS/文章/SEO -->
+    </article>
+    <footer>本站包含亚马逊联盟链接，从合格购买中赚取佣金</footer>
+</body>
+</html>
+[//]: # (HEXO-BLOG-END)
